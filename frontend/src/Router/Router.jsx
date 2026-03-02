@@ -5,7 +5,7 @@ import Home from "../pages/Home/Home";
 
 const router = createBrowserRouter([
     {
-        path: "/capsule", // GitHub Pages repo name
+        path: "/", // Vercel root path
         element: <MainLayout />, // Layout wrapper
         children: [
             { path: "", element: <Home /> }, // default page
